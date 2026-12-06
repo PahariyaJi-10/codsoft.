@@ -1,5 +1,4 @@
-# ⏰ Alarm Clock App
-
+# ⏰ Alarm Clock App:-
 A modern Alarm Clock application built using **Kotlin** and **Jetpack Compose** for Android. The app allows users to create, manage, and schedule alarms with a clean Material 3 user interface.
 
 # 🚀 Features
@@ -103,6 +102,5 @@ GitHub: https://github.com/PahariyaJi-10
 
 ##For Clone Repo :-
 git clone https://github.com/PahariyaJi-10/codsoft..git
----
 
 
