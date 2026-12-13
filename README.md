@@ -95,11 +95,6 @@ com.divyansh.alarmclockapp
 * Custom Alarm Sounds
 * Dark Mode
 * Alarm Countdown
-
-
-
-GitHub: https://github.com/PahariyaJi-10
-
 ##For Clone Repo :-
 git clone https://github.com/PahariyaJi-10/codsoft..git
 
